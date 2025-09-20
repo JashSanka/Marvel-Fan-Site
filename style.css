@@ -1,0 +1,275 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+html{
+    scroll-behavior: smooth;
+    background-color: rgba(35, 18, 18, 0.688);
+    
+}
+/* Navbar */
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+   
+    background-color: rgba(26, 16, 16, 0.688);
+    height: 20vh;
+    position: sticky;
+    gap: 50%;
+    z-index: -1;
+    opacity: 0.65;
+    
+}
+nav .mg{
+
+width: 40px;
+height: 40px;
+
+ padding-bottom: 60px;
+
+}
+nav ul{
+    display: flex;
+    list-style: none;
+   
+    gap: 2rem;
+    
+}
+nav ul li{
+    font-size: 30px;
+    font-weight: 600;
+    
+    color: white;
+}
+.mg img{
+    width: 100px;
+    height: 100px;
+   
+}
+div #elem :hover{
+    background-color: red;
+    border: 2px solid black;
+    border-radius: 20px;
+
+}
+/* home */
+.home{
+    border: 2px solid black;
+    height: 65vh;
+    align-content: center;
+    text-align: center;
+    background-image: url('assets/background.jpg');
+    background-repeat: no-repeat;
+    background-size: 100%;
+    opacity: 0.6;
+}
+.home h1{
+    color: white;
+    margin-bottom: 20px;
+    font-size: 11vh;
+    
+    
+}
+.home .btn{
+    border-radius: 20px;
+    width: 20vw;
+    height: 10vh;
+    font-size: 30px;
+    
+    
+    
+}
+ button{
+ background-color:brown;
+ color: white;
+ }
+
+ /* characters */
+ #about{
+    border: 2px solid black;
+    width: 100vw;
+    height: 70vh;
+    text-align: center;
+    
+    
+ }
+ #about h1{
+      color: white;
+      font-size: 10vh;
+ }
+ .avengers{
+    display: flex;
+    gap: 100px;
+    justify-content: center;
+    
+    
+ }
+ .ironman{
+    margin: auto;
+    margin-top: 30px;
+    border: 2px solid black;
+    border-radius: 20px;
+    width: 20vw;
+    height: 50vh;
+    background-color: rgb(59, 21, 21);
+ }
+ .ironman img{
+    width:170px;
+ }
+ .ironman .img{
+    border-radius: 20px;
+    background-color:rgb(64, 40, 40) ;
+ }
+ .ironman .info{
+    
+    color: white;
+    text-align: left;
+ }
+ .ironman .info p{
+    text-wrap: wrap;
+    font-size: 27px;
+ }
+ .captainamerica{
+    margin: auto;
+    margin-top: 30px;
+    border: 2px solid black;
+    border-radius: 20px;
+    width: 20vw;
+    height: 50vh;
+    background-color: rgb(59, 21, 21);
+ }
+ .captainamerica img{
+    width: 150px;
+ }
+ .captainamerica .img{
+     border-radius: 20px;
+    background-color:rgb(64, 40, 40) ;
+ }
+ .captainamerica .info{
+    text-align: left;
+    color: white;
+    font-size: 27px;
+    margin-left: 10px;
+    margin-top: 10px;
+ }
+ .thor{
+    margin: auto;
+    margin-top: 30px;
+    border: 2px solid black;
+    border-radius: 20px;
+    width: 20vw;
+    height: 50vh;
+    background-color: rgb(59, 21, 21);
+ }
+ .thor img{
+    width: 200px;
+ }
+ .thor .img{
+     border-radius: 20px;
+    background-color:rgb(64, 40, 40) ;
+ }
+ .thor .info{
+    text-align: left;
+    color: white;
+    font-size: 27px;
+    margin-left: 10px;
+    
+ }
+ /* Worlds */
+ .worlds{
+    width: 100vw;
+    height: 90vh;
+    border: 2px solid black;
+    text-align: center;
+    
+
+ }
+ .worlds h1{
+    color: white;
+      font-size: 10vh;
+ }
+ .planets{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    gap:100px;
+ }
+ .earth{
+    border: 2px solid black;
+    background-color: rgb(59, 21, 21);
+    border-radius: 20px;
+    width:20vw;
+    height:50vh;
+    margin: auto;
+    margin-top: 30px;
+ }
+ .earth img{
+    width: 170px;
+ }
+ .earth .img{
+     border-radius: 20px;
+    background-color:rgb(64, 40, 40) ;
+ }
+ .earth .info{
+     text-align: left;
+    color: white;
+    font-size: 30px;
+    margin-left: 10px;
+    margin-top: 10px;
+ }
+ .asgard{
+    border: 2px solid black;
+    background-color: rgb(59, 21, 21);
+    border-radius: 20px;
+    width:20vw;
+    height:50vh;
+    margin: auto;
+    margin-top: 30px;
+ }
+ .asgard img{
+    width: 290px;
+    height: 170px;
+    border-radius: 20px;
+ }
+ .asgard .img{
+    border-radius: 20px;
+    background-color:rgb(64, 40, 40) ;
+ }
+ .asgard .info{
+    text-align: left;
+    color: white;
+    font-size: 30px;
+    margin-left: 10px;
+    margin-top: 10px;
+ }
+ .knowhere{
+    border: 2px solid black;
+    background-color: rgb(59, 21, 21);
+    border-radius: 20px;
+    width:20vw;
+    height:50vh;
+    margin: auto;
+    margin-top: 30px;
+ }
+ .knowhere img{
+     width: 290px;
+    height: 170px;
+}
+.knowhere .img{
+     border-radius: 20px;
+    background-color:rgb(64, 40, 40) ;
+}
+.knowhere .info{
+    text-align: left;
+    color: white;
+    font-size: 30px;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+h6{
+    font-size: 30px;
+    color: white;
+    text-align: center;
+}
+ 
